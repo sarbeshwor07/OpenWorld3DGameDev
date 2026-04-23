@@ -1,0 +1,32 @@
+
+=== Mon Apr  6 12:35:36 2026
+
+Packages were changed.
+Update Mode: updateDependencies
+
+The following packages were updated:
+  com.unity.inputsystem from version 1.8.2 to 1.14.2
+  com.unity.collections from version 2.4.1 to 2.5.1
+  com.unity.render-pipelines.universal from version 17.0.3 to 17.0.4
+  com.unity.render-pipelines.core from version 17.0.3 to 17.0.4
+
+=== Mon Apr  6 12:35:36 2026
+
+Packages were changed.
+Update Mode: mergeDefaultDependencies
+
+The following packages were added:
+  com.unity.cinemachine@3.1.2
+  com.unity.collections@2.5.1
+  com.unity.render-pipelines.core@17.0.4
+  com.unity.render-pipelines.universal@17.0.4
+  com.unity.render-pipelines.universal-config@17.0.3
+  com.unity.rendering.light-transport@1.0.1
+
+=== Thu Apr 16 10:24:45 2026
+
+Packages were changed.
+Update Mode: mergeDefaultDependencies
+
+The following packages were added:
+  com.unity.toonshader@0.10.0-preview
